@@ -40,7 +40,7 @@ I obtained my Ph.D. in [Electrical Engineering and Computer Sciences](https://ee
 
 **General audience articles about my recent work:** [Can AI replace college advisers? Research says not yet](https://engineering.princeton.edu/news/2026/11/16/can-ai-replace-college-advisers-research-says-not-yet) (Julia Schwarz), [_Rethinking AI’s impact on society through the lens of fairness_ (CSML)](https://csml.princeton.edu/news/lydia-liu-rethinking-ai%E2%80%99s-impact-society-through-lens-fairness), [Department News](https://www.cs.princeton.edu/news/lydia-liu-expert-social-impacts-machine-learning-has-joined-faculty).
 
-**Broader impacts:** Our work on [bridging prediction and intervention](https://arxiv.org/abs/2507.05216) has informed recent governmental AI evaluation guidance in the [U.S.](https://www.nist.gov/news-events/news/2026/11/toward-best-practices-evaluating-si-driven-uplift) and [Europe](https://www.cpb.nl/publicatie/scoren-zonder-doel-te-treffen-een-handreiking-voor-het-meten-van-de-effectiviteit-van) and has been cited in a 2026 [Amnesty International report](https://www.amnestyusa.org/wp-content/uploads/2026/06/Automating-Suspicion-Risk-Profiling-as-a-Smokescreen-for-Structural-Discrimination-and-Inequality.pdf) on automated decision systems. Our research on [human expertise in AI-assisted college advising](https://arxiv.org/abs/2505.13325) was featured in the [National Institute for Student Success’s 2025 Annual Impact Report](https://niss.gsu.edu/incubator/).
+**Broader impacts:** Our work on [bridging prediction and intervention](#bridging-prediction-intervention) has informed recent governmental AI evaluation guidance in the [U.S.](https://www.nist.gov/news-events/news/2026/11/toward-best-practices-evaluating-si-driven-uplift) and [Europe](https://www.cpb.nl/publicatie/scoren-zonder-doel-te-treffen-een-handreiking-voor-het-meten-van-de-effectiviteit-van) and has been cited in a 2026 [Amnesty International report](https://www.amnestyusa.org/wp-content/uploads/2026/06/Automating-Suspicion-Risk-Profiling-as-a-Smokescreen-for-Structural-Discrimination-and-Inequality.pdf) on automated decision systems. Our research on [human expertise in AI-assisted college advising](#discretion-in-the-loop) was featured in the [National Institute for Student Success’s 2025 Annual Impact Report](https://niss.gsu.edu/incubator/).
 
 [My work as a poet](https://lydialiupoet.com/work) has been supported by a [MacDowell](https://www.macdowell.org) fellowship.
 
@@ -61,13 +61,13 @@ I obtained my Ph.D. in [Electrical Engineering and Computer Sciences](https://ee
   </div>
 
   <div class="selected-publication">
-    <p class="pub-title">Bridging Prediction and Intervention Problems in Social Systems.</p>
+    <p class="pub-title" id="bridging-prediction-intervention">Bridging Prediction and Intervention Problems in Social Systems.</p>
     <p class="pub-meta">Lydia T. Liu<sup>*</sup>, Inioluwa Deborah Raji<sup>*</sup>, Angela Zhou<sup>*</sup>, et al. Working white paper, 2025.</p>
     <p class="pub-links"><a href="https://arxiv.org/abs/2507.05216">arxiv</a></p>
   </div>
 
   <div class="selected-publication">
-    <p class="pub-title">Discretion in the Loop: Human Expertise in Algorithm-Assisted College Advising.</p>
+    <p class="pub-title" id="discretion-in-the-loop">Discretion in the Loop: Human Expertise in Algorithm-Assisted College Advising.</p>
     <p class="pub-meta">Kara Schechtman, Benjamin Brandon, Jenise Stafford, Hannah Li<sup>^</sup>, Lydia T. Liu<sup>^</sup>. ACM EAAMO (non-archival), 2025.</p>
     <p class="pub-links"><a href="https://arxiv.org/abs/2505.13325">arxiv</a></p>
   </div>
