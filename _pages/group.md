@@ -40,13 +40,13 @@ nav_order: 4
     </div>
   </div>
 
-  <div class="card people-card people-card-placeholder">
+  <div class="card people-card">
     <div class="card-body">
-      <div class="people-card-initials">IS</div>
-      <h3 class="card-title">Incoming Student</h3>
+      <div class="people-card-initials">JK</div>
+      <h3 class="card-title">Joonhyuk Ko</h3>
       <p class="people-card-role">PhD Student</p>
       <p class="people-card-links">
-        <span>Coming soon</span>
+        <a href="https://www.joonhyukko.com/" title="Website" rel="external nofollow noopener" target="_blank"><i class="fa-solid fa-globe"></i><span>Website</span></a>
       </p>
     </div>
   </div>
@@ -62,13 +62,13 @@ nav_order: 4
     </div>
   </div>
 
-  <div class="card people-card people-card-placeholder">
+  <div class="card people-card">
     <div class="card-body">
-      <div class="people-card-initials">IP</div>
-      <h3 class="card-title">Incoming Postdoc</h3>
-      <p class="people-card-role">Postdoctoral Researcher</p>
+      <div class="people-card-initials">EF</div>
+      <h3 class="card-title">Eve Fleisig</h3>
+      <p class="people-card-role">Postdoctoral Researcher, co-advised with Arvind Narayanan</p>
       <p class="people-card-links">
-        <span>Coming soon</span>
+        <a href="https://www.efleisig.com/" title="Website" rel="external nofollow noopener" target="_blank"><i class="fa-solid fa-globe"></i><span>Website</span></a>
       </p>
     </div>
   </div>

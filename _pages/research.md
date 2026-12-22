@@ -46,9 +46,13 @@ Currently, my work revolves around three interconnected questions. I also take p
 
 ### Manuscripts
 
+- Lydia T. Liu.<br>
+  **Organizational Projects of AI: Beyond Capability-Centered Accounts of Societal Impact.**<br>
+  _Preprint_, 2026. [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7716738)
+
 - Lydia T. Liu, Kara Schechtman, Pengyi Shi, Angela Zhou<sup>&alpha;-&beta;</sup>.<br>
   **Learning through Capacity Awareness to Minimize Hospital Readmissions.**<br>
-  _Preprint_, 2026. [arxiv](https://arxiv.org/abs/2611.11493)
+  _Accepted at AAAI AISI 2027_. [arxiv](https://arxiv.org/abs/2611.11493)
 
 - Inioluwa Deborah Raji<sup>*</sup>, Lydia T. Liu<sup>*</sup>, Angela Zhou<sup>*</sup>, et al.<br>
   **Bridging Predictions and Interventions: An Integrated Framework for Automated Decision-Systems.**<br>
@@ -236,7 +240,7 @@ Our work has been featured in:
     const rules = [
       [
         "prediction-social",
-        /Learning through Capacity Awareness|Bridging Prediction and Intervention Problems|Bridging Predictions and Interventions|The Book of Life approach|Reimagining the Machine Learning Life Cycle|The Reach of Fairness|On the Actionability of Outcome Prediction|Delayed Impact of Fair Machine Learning|The Disparate Equilibria|Balancing Competing Objectives|A Baseline that Matters/i,
+        /Organizational Projects of AI|Learning through Capacity Awareness|Bridging Prediction and Intervention Problems|Bridging Predictions and Interventions|The Book of Life approach|Reimagining the Machine Learning Life Cycle|The Reach of Fairness|On the Actionability of Outcome Prediction|Delayed Impact of Fair Machine Learning|The Disparate Equilibria|Balancing Competing Objectives|A Baseline that Matters/i,
       ],
       [
         "causal-human-ai",
