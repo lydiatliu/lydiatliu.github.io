@@ -51,17 +51,6 @@ nav_order: 4
     </div>
   </div>
 
-  <div class="card people-card people-card-placeholder">
-    <div class="card-body">
-      <div class="people-card-initials">IS</div>
-      <h3 class="card-title">Incoming Student</h3>
-      <p class="people-card-role">PhD Student</p>
-      <p class="people-card-links">
-        <span>Coming soon</span>
-      </p>
-    </div>
-  </div>
-
   <div class="card people-card">
     <div class="card-body">
       <div class="people-card-initials">EF</div>
@@ -69,6 +58,17 @@ nav_order: 4
       <p class="people-card-role">Postdoctoral Researcher, co-advised with Arvind Narayanan</p>
       <p class="people-card-links">
         <a href="https://www.efleisig.com/" title="Website" rel="external nofollow noopener" target="_blank"><i class="fa-solid fa-globe"></i><span>Website</span></a>
+      </p>
+    </div>
+  </div>
+
+  <div class="card people-card people-card-placeholder">
+    <div class="card-body">
+      <div class="people-card-initials">IS</div>
+      <h3 class="card-title">Incoming Student</h3>
+      <p class="people-card-role">PhD Student</p>
+      <p class="people-card-links">
+        <span>Coming soon</span>
       </p>
     </div>
   </div>
