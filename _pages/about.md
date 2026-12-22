@@ -32,7 +32,7 @@ latest_posts:
   enabled: false
 ---
 
-Hi there! I am a [computer scientist](https://www.cs.princeton.edu) at Princeton University, where I direct the [HAIKU Lab](/group/) for human-AI collaboration. I am broadly interested in the _scientific_ and _normative foundations_ of machine learning and algorithmic decision-making, with a focus on societal impact and welfare. I am a faculty affiliate of the [Center for Information Technology Policy](https://citp.princeton.edu), [Center for Statistics and Machine Learning](https://csml.princeton.edu), [Princeton Human Computer Interaction](https://hci.princeton.edu), [Princeton Language and Intelligence](https://pli.princeton.edu), and the [AI Lab](https://ai.princeton.edu/ai-lab).
+Hi there! I am a [computer scientist](https://www.cs.princeton.edu) at Princeton University, where I direct the [HAIKU Lab](/group/) for human-AI collaboration. I am broadly interested in the _scientific_ and _normative foundations_ of machine learning and algorithmic decision-making, with a focus on societal impact and welfare. I am a co-investigator of [Princeton Societal AI](https://societal.dais.princeton.edu) and core faculty of [Princeton AI Alignment and Safety](https://alignment.dais.princeton.edu/people/leadership-and-core-faculty). I am a faculty affiliate of the [Center for Information Technology Policy](https://citp.princeton.edu), [Center for Statistics and Machine Learning](https://csml.princeton.edu), [Princeton Human Computer Interaction](https://hci.princeton.edu), [Princeton Language and Intelligence](https://pli.princeton.edu), and the [AI Lab](https://ai.princeton.edu/ai-lab).
 
 I am the recipient of a Spencer Foundation Award, an Amazon Research Award, fellowships from Microsoft Research and from Open Philanthropy, an NUS Development Grant, and an ICML Best Paper Award.
 
@@ -62,7 +62,7 @@ I obtained my Ph.D. in [Electrical Engineering and Computer Sciences](https://ee
 
   <div class="selected-publication">
     <p class="pub-title" id="bridging-prediction-intervention">Bridging Prediction and Intervention Problems in Social Systems.</p>
-    <p class="pub-meta">Lydia T. Liu<sup>*</sup>, Inioluwa Deborah Raji<sup>*</sup>, Angela Zhou<sup>*</sup>, et al. Working white paper, 2025.</p>
+    <p class="pub-meta">Lydia T. Liu<sup>*</sup>, Inioluwa Deborah Raji<sup>*</sup>, Angela Zhou<sup>*</sup>, et al. Under review. Preprint, 2025.</p>
     <p class="pub-links"><a href="https://arxiv.org/abs/2507.05216">arxiv</a></p>
   </div>
 
